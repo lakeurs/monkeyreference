@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="stylesheet" href="/src/styles.css" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MonkeyReference V2</title>
+    <script type="module" src="/src/main.ts" defer></script>
+  </head>
+  <body>
+    <div class="app">
+      <header>
+        <h1>MonkeyReference V2</h1>
+      </header>
+
+      <div id="permission-banner" class="permission-banner" style="display: none;">
+        <div class="permission-text">
+          <strong>Accessibility permission required</strong>
+          <span>Grant access in System Settings for typing to work</span>
+        </div>
+        <div class="permission-actions">
+          <button id="btn-open-settings" class="btn btn-preset">Open Settings</button>
+          <button id="btn-recheck" class="btn btn-preset">Re-check</button>
+        </div>
+      </div>
+
+      <section class="card">
+        <textarea
+          id="text-input"
+          placeholder="Paste your text here..."
+          spellcheck="false"
+        ></textarea>
+        <p class="hint">Use the "^" symbol to set where the auto-typer starts from</p>
+
+        <div class="controls">
+          <button id="btn-start" class="btn btn-primary">Start</button>
+          <button id="btn-pause" class="btn btn-secondary" disabled>Pause</button>
+          <button id="btn-stop" class="btn btn-danger" disabled>Stop</button>
+        </div>
+
+        <div class="progress-container">
+          <div class="progress-track">
+            <div class="progress-fill" id="progress-bar"></div>
+          </div>
+          <div class="progress-info">
+            <span id="status">Ready</span>
+            <span id="progress-pct"></span>
+          </div>
+        </div>
+
+        <div class="divider"></div>
+
+        <div class="settings">
+          <div class="setting-group">
+            <div class="setting-header">
+              <label>Speed</label>
+              <span class="setting-value" id="wpm-label">50 – 80 WPM</span>
+            </div>
+            <div class="dual-slider">
+              <span class="slider-label">Min</span>
+              <input type="range" id="wpm-min" min="10" max="200" value="50" />
+            </div>
+            <div class="dual-slider">
+              <span class="slider-label">Max</span>
+              <input type="range" id="wpm-max" min="10" max="200" value="80" />
+            </div>
+            <div class="presets">
+              <button class="btn btn-preset" data-min="20" data-max="40">Slow</button>
+              <button class="btn btn-preset" data-min="50" data-max="80">Medium</button>
+              <button class="btn btn-preset" data-min="90" data-max="130">Fast</button>
+            </div>
+          </div>
+
+          <div class="setting-group">
+            <div class="setting-header">
+              <label>Mistype Chance</label>
+              <span class="setting-value" id="mistype-label">10%</span>
+            </div>
+            <input type="range" id="mistype" min="0" max="35" value="10" />
+          </div>
+        </div>
+
+        <button id="btn-format" class="btn btn-ghost full-width">
+          Remove Formatting
+        </button>
+      </section>
+
+      <footer>
+        <p id="footer-hint"></p>
+      </footer>
+    </div>
+  </body>
+</html>

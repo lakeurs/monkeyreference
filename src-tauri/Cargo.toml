@@ -1,0 +1,21 @@
+[package]
+name = "monkey-type"
+version = "0.1.0"
+description = "Auto-typing tool with realistic keystroke simulation"
+authors = ["you"]
+edition = "2021"
+
+[lib]
+name = "monkey_type_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = [] }
+tauri-plugin-opener = "2"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+enigo = "0.2"
+rand = "0.8"

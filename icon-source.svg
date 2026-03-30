@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <!-- Background: black rounded rectangle with purple border -->
+  <rect x="28" y="28" width="968" height="968" rx="210" ry="210"
+        fill="#09090b" stroke="#6366f1" stroke-width="36"/>
+
+  <!-- Monkey typing icon, scaled and centered -->
+  <g transform="translate(70, 100) scale(1.3)">
+    <!-- Body -->
+    <ellipse cx="340" cy="345" rx="110" ry="120" fill="#c8914a"/>
+    <!-- Tummy -->
+    <ellipse cx="340" cy="355" rx="65" ry="80" fill="#e8c090"/>
+    <!-- Left ear -->
+    <ellipse cx="218" cy="240" rx="28" ry="26" fill="#c8914a"/>
+    <ellipse cx="218" cy="240" rx="16" ry="15" fill="#e8a070"/>
+    <!-- Right ear -->
+    <ellipse cx="462" cy="240" rx="28" ry="26" fill="#c8914a"/>
+    <ellipse cx="462" cy="240" rx="16" ry="15" fill="#e8a070"/>
+    <!-- Head -->
+    <ellipse cx="340" cy="230" rx="105" ry="100" fill="#c8914a"/>
+    <!-- Face patch -->
+    <ellipse cx="340" cy="255" rx="70" ry="60" fill="#e8c090"/>
+    <!-- Left eye white -->
+    <ellipse cx="305" cy="215" rx="20" ry="20" fill="#fff"/>
+    <!-- Left pupil -->
+    <ellipse cx="308" cy="217" rx="11" ry="12" fill="#2a1a08"/>
+    <!-- Left eye shine -->
+    <ellipse cx="312" cy="213" rx="4" ry="3" fill="#fff"/>
+    <!-- Right eye white -->
+    <ellipse cx="375" cy="215" rx="20" ry="20" fill="#fff"/>
+    <!-- Right pupil -->
+    <ellipse cx="378" cy="217" rx="11" ry="12" fill="#2a1a08"/>
+    <!-- Right eye shine -->
+    <ellipse cx="382" cy="213" rx="4" ry="3" fill="#fff"/>
+    <!-- Nose -->
+    <ellipse cx="340" cy="248" rx="14" ry="9" fill="#b07040"/>
+    <ellipse cx="333" cy="248" rx="5" ry="4" fill="#7a4020"/>
+    <ellipse cx="347" cy="248" rx="5" ry="4" fill="#7a4020"/>
+    <!-- Mouth -->
+    <path d="M318 268 Q340 285 362 268" fill="none" stroke="#7a4020" stroke-width="3" stroke-linecap="round"/>
+    <!-- Left arm -->
+    <path d="M235 335 Q185 390 210 445" fill="none" stroke="#c8914a" stroke-width="32" stroke-linecap="round"/>
+    <ellipse cx="210" cy="449" rx="22" ry="16" fill="#c8914a"/>
+    <!-- Right arm -->
+    <path d="M445 335 Q495 390 470 445" fill="none" stroke="#c8914a" stroke-width="32" stroke-linecap="round"/>
+    <ellipse cx="470" cy="449" rx="22" ry="16" fill="#c8914a"/>
+    <!-- Tail -->
+    <path d="M440 430 Q530 445 540 390 Q550 340 510 320" fill="none" stroke="#c8914a" stroke-width="18" stroke-linecap="round"/>
+    <!-- Keyboard base -->
+    <rect x="155" y="440" width="370" height="68" rx="10" fill="#4a4a5a"/>
+    <rect x="163" y="448" width="354" height="52" rx="7" fill="#3a3a4a"/>
+    <!-- Key row 1 -->
+    <rect x="173" y="454" width="34" height="20" rx="4" fill="#5a5a6e"/>
+    <rect x="212" y="454" width="34" height="20" rx="4" fill="#5a5a6e"/>
+    <rect x="251" y="454" width="34" height="20" rx="4" fill="#5a5a6e"/>
+    <rect x="290" y="454" width="34" height="20" rx="4" fill="#5a5a6e"/>
+    <rect x="329" y="454" width="34" height="20" rx="4" fill="#5a5a6e"/>
+    <rect x="368" y="454" width="34" height="20" rx="4" fill="#5a5a6e"/>
+    <rect x="407" y="454" width="34" height="20" rx="4" fill="#5a5a6e"/>
+    <rect x="446" y="454" width="34" height="20" rx="4" fill="#5a5a6e"/>
+    <!-- Key row 2 -->
+    <rect x="185" y="479" width="34" height="20" rx="4" fill="#5a5a6e"/>
+    <rect x="224" y="479" width="34" height="20" rx="4" fill="#5a5a6e"/>
+    <rect x="263" y="479" width="34" height="20" rx="4" fill="#5a5a6e"/>
+    <rect x="302" y="479" width="34" height="20" rx="4" fill="#5a5a6e"/>
+    <rect x="341" y="479" width="34" height="20" rx="4" fill="#5a5a6e"/>
+    <rect x="380" y="479" width="34" height="20" rx="4" fill="#5a5a6e"/>
+    <rect x="419" y="479" width="34" height="20" rx="4" fill="#5a5a6e"/>
+  </g>
+</svg>
